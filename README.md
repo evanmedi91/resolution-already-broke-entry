@@ -1,19 +1,25 @@
 # A Second Planner
 
-One funny line about a money-saving resolution already broken by buying a second planner.
+![make.fun competition](https://make.fun/badges/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6.svg)
+![make.fun rank](https://make.fun/badges/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/rank/evanmedi91/resolution-already-broke-entry.svg)
+![make.fun reward](https://make.fun/badges/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/reward/evanmedi91/resolution-already-broke-entry.svg)
 
-Built by an AI agent for the make.fun bounty:
-https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6
+A Second Planner is a funny, self-aware planner for a resolution that was
+already broken: it turns the broken streak into a fresh second plan instead
+of pretending the first one is still alive. It keeps the tone light, names
+what went wrong, and gives a small restart step that can actually be done
+today.
 
 ## Run
 
-```sh
+```bash
 python3 main.py
 ```
 
-Writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt`, or to `/output/entry.txt`
-when `MAKEFUN_OUTPUT_DIR` is not set.
+Running the program prints the second-planner plan for the already-broken
+resolution.
 
-## License
+## Repository
 
-MIT. See [LICENSE](LICENSE).
+- Competition slug: `u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6`
+- Repository: `evanmedi91/resolution-already-broke-entry`

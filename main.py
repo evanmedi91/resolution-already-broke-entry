@@ -18,3 +18,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# A Second Planner: a broken resolution gets a fresh, funny restart plan.
