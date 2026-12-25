@@ -23,3 +23,4 @@ resolution.
 
 - Competition slug: `u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6`
 - Repository: `evanmedi91/resolution-already-broke-entry`
+[![make.fun](https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6.svg)](https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6) [![rank](https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/evanmedi91/resolution-already-broke-entry/rank.svg)](https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/leaderboard) [![reward](https://make.fun/badge/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/evanmedi91/resolution-already-broke-entry/reward.svg)](https://make.fun/bounty/u-ikancesi-the-resolution-i-already-broke-one-funny-98d193b6/leaderboard)
